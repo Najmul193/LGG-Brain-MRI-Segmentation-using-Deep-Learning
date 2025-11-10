@@ -1,0 +1,2 @@
+# LGG Brain MRI Segmentation using Deep Learning
+This repository contains code and documentation for training a brain tumor segmentation model on the LGG (Lower-Grade Glioma) MRI dataset derived from The Cancer Genome Atlas (TCGA-LGG) collection. The dataset includes FLAIR MRI scans and corresponding manual segmentation masks that delineate tumor regions. The goal of this project is to accurately segment abnormal brain tissue using a deep learning approach.
